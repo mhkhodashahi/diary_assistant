@@ -1,0 +1,1 @@
+{"root":["./src/env.d.ts","./src/main.ts","./src/composables/useassistantexplanations.ts","./src/composables/useformatters.ts","./src/lib/api.ts","./src/lib/i18n.ts","./src/app.vue","./src/views/cowsview.vue","./src/views/dashboardview.vue","./src/views/importsview.vue","./src/views/membersview.vue","./src/views/settingsview.vue","./src/views/tasksview.vue"],"version":"5.9.3"}
